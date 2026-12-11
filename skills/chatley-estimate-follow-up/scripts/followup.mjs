@@ -286,7 +286,7 @@ var COPY = {
     // CPO 2026-11-30
     titleTag: "Free Estimate Builder for Trades and Auto Shops | Chatley",
     metaDescription: "Build a clean estimate from your own prices: labor, parts, items, fees and tax, with a total you can text or print.",
-    eyebrow: "Trade Quote Builder",
+    eyebrow: "Chatley AI Quote Builder",
     headline: "Build a clean estimate from your own prices",
     subhead: "Add your labor rate, parts, items and fees. Get a line-by-line estimate with tax and a total you can text, email or print. Nothing is filled in for you.",
     button: "Build my estimate"
