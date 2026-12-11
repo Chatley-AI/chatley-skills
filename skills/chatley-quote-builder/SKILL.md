@@ -8,7 +8,7 @@ metadata:
   homepage: https://tools.chatley.ai/quote-builder
 ---
 
-# Chatley Quote Builder
+# Chatley AI Quote Builder
 
 Turns the owner's own prices and the job details into an estimate with line totals, tax and a total.
 

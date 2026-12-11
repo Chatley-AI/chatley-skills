@@ -10,7 +10,7 @@ They follow the open Agent Skills format (a folder with a `SKILL.md`), so any ag
 |---|---|
 | [Missed-Call Cost Calculator](skills/missed-call-cost-calculator/) | Estimate what missed phone calls could cost an HVAC, plumbing or other home-service shop each month, from the owner's own numbers. |
 | [Chatley Receptionist Builder](skills/chatley-receptionist-builder/) | Write a phone receptionist script for a home-service business from its own hours, prices and service area. |
-| [Chatley Quote Builder](skills/chatley-quote-builder/) | Build a clean job estimate for a trade or auto shop from the owner's own prices: labor, parts with markup, flat fees and tax. |
+| [Chatley AI Quote Builder](skills/chatley-quote-builder/) | Build a clean job estimate for a trade or auto shop from the owner's own prices: labor, parts with markup, flat fees and tax. |
 | [Chatley Agency Front Desk Kit](skills/chatley-agency-front-desk-kit/) | Write front desk call scripts and intake checklists for an independent insurance agency: quote intake by line of business, COI requests, claims, routing and front desk rules. |
 | [Chatley Review Request Writer](skills/chatley-review-request-writer/) | Write review request texts and an email that ask every customer for an honest review, with a STOP line and the sending rules. |
 | [Chatley Estimate Follow-up](skills/chatley-estimate-follow-up/) | Write three calm follow-ups for an open auto repair estimate, with no pressure, scare tactics or deals. |
